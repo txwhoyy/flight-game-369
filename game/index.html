@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyharbor Run — 12 island airstrips, 36 target rings, 6 aircraft liveries</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Skyharbor Run flight game canvas"></canvas>
+  <section id="brief" aria-label="Flight brief">
+    <h1>SKYHARBOR RUN</h1>
+    <p>Chase-view flight over a volcanic archipelago. Thread <strong>36 target rings</strong>,
+       land on <strong>12 island airstrips</strong>, and bring the mail home before fuel and daylight run out.</p>
+    <ul>
+      <li><b>W / S</b> throttle &nbsp; <b>A / D</b> or <b>&larr; &rarr;</b> bank &nbsp; <b>&uarr; &darr;</b> pitch</li>
+      <li><b>Mouse</b> steer &nbsp; <b>G</b> landing gear &nbsp; <b>F</b> flaps &nbsp; <b>B</b> brake</li>
+      <li><b>1&ndash;6</b> aircraft livery &nbsp; <b>C</b> camera &nbsp; <b>P</b> pause &nbsp; <b>R</b> restart sortie</li>
+    </ul>
+    <button id="launch" type="button">Take off from Kala Bay</button>
+    <p id="brief-note">Slow flight stalls. Fast flight burns fuel. A gentle touchdown on the centreline
+       repairs the airframe, refuels, and loads the next mail sack.</p>
+  </section>
+</main>
+<script type="module" src="main-game.js"></script>
+</body>
+</html>
